@@ -12,12 +12,20 @@
       "iconURL": "https://raw.githubusercontent.com/ssalonen/opencode-mobile-ipa/main/icon.png",
       "tintColor": "007AFF",
       "category": "utilities",
-      "version": "1.0.31",
-      "versionDate": "2026-11-29T05:46:21+00:00",
+      "version": "1.0.32",
+      "versionDate": "2026-12-06T06:06:58+00:00",
       "versionDescription": "See GitHub release notes.",
-      "downloadURL": "https://github.com/ssalonen/opencode-mobile-ipa/releases/download/v1.0.31-f7bf91b/OpenCodeMobile.ipa",
+      "downloadURL": "https://github.com/ssalonen/opencode-mobile-ipa/releases/download/v1.0.32-f7bf91b/OpenCodeMobile.ipa",
       "size": 9937716,
       "versions": [
+        {
+          "version": "1.0.32",
+          "date": "2026-12-06T06:06:58+00:00",
+          "localizedDescription": "See GitHub release notes.",
+          "downloadURL": "https://github.com/ssalonen/opencode-mobile-ipa/releases/download/v1.0.32-f7bf91b/OpenCodeMobile.ipa",
+          "size": 9937716,
+          "minOSVersion": "15.1"
+        },
         {
           "version": "1.0.31",
           "date": "2026-11-29T05:46:21+00:00",
